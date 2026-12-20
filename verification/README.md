@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `de5c9f31aafc37378cf8a019fca12cdc8ae2a1ea`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `731aa37e14b4d5a16da1c17bb7a43baa971a1ad1`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为扁平设备树（FDT/DTB）二进制头部解析器，校验 0xD00DFEED 大端魔数、totalsize 及结构/字符串段偏移边界。
 - [独立判据及枚举](model.k) 生成 24 个观察值，期望为真的有 3 个，为假的有 21 个。
 - 输入边界为魔数、总长、结构块偏移与截断缓冲组合共 32 组 FDT 头部解析校验。
