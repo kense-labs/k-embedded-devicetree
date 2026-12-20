@@ -1,6 +1,6 @@
 # k-embedded-devicetree
 
-K1154 · 设备描述解析 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1154 · 设备描述解析 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 扁平设备树（FDT/DTB）二进制头部解析器，校验 0xD00DFEED 大端魔数、totalsize 及结构/字符串段偏移边界。
 
@@ -11,7 +11,7 @@ K1154 · 设备描述解析 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import embedded_devicetree;`：
 
 ```sh
-k add kense-labs/k-embedded-devicetree --version "^0.1.0"
+k add kense-labs/k-embedded-devicetree --version "^0.1.1"
 k lock
 k audit
 ```
