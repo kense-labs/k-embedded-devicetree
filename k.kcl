@@ -1,6 +1,6 @@
 package {
     name = "embedded_devicetree"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1154 K 设备描述解析 (系统互操作 / 嵌入式系统)"
