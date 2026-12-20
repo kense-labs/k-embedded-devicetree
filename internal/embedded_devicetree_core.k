@@ -1,4 +1,4 @@
-namespace core;
+namespace embedded_devicetree_core;
 
 import std;
 

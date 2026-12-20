@@ -1,7 +1,7 @@
 namespace embedded_devicetree;
 
 import std;
-import .internal.core;
+import .internal.embedded_devicetree_core;
 
 struct FdtHeader {
     ok:         bool = false,
@@ -22,9 +22,9 @@ fn decode_tree(b: const u8[:]) -> FdtHeader {
     if b.len < 16 || b[0] != 208 || b[1] != 13 || b[2] != 254 || b[3] != 237 {
         return FdtHeader { ok: false, rc: 1, .. };
     }
-    let total_size = core::u32_be(b, 4);
-    let off_struct = core::u32_be(b, 8);
-    let ver = core::u32_be(b, 12);
+    let total_size = embedded_devicetree_core::u32_be(b, 4);
+    let off_struct = embedded_devicetree_core::u32_be(b, 8);
+    let ver = embedded_devicetree_core::u32_be(b, 12);
     if total_size < 16 || total_size > b.len || off_struct < 16 || off_struct > total_size {
         return FdtHeader { ok: false, rc: 2, .. };
     }
