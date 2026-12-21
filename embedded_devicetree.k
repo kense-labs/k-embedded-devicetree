@@ -11,14 +11,14 @@ struct FdtHeader {
     version:    i64  = 0,
 }
 
-fn devicetree_diagnostic(rc: i64) -> const u8[:] {
+inline fn devicetree_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid FDT magic (expected 0xD00DFEED)"; }
     return "FDT totalsize or struct offset out of bounds";
 }
 
 // Compact FDT header: [magic(4), totalsize(4), off_dt_struct(4), version(4), payload...]
-fn decode_tree(b: const u8[:]) -> FdtHeader {
+inline fn decode_tree(b: const u8[:]) -> FdtHeader {
     if b.len < 16 || b[0] != 208 || b[1] != 13 || b[2] != 254 || b[3] != 237 {
         return FdtHeader { ok: false, rc: 1, .. };
     }
